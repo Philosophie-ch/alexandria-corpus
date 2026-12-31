@@ -375,7 +375,7 @@ id,author_key,given_name_latex,given_name_unicode,family_name_latex,family_name_
 35377,camos_f,Francesc,Francesc,Cam{\'o}s,Camós,,,,,,,false,,
 35378,camosy,Charles C.,Charles C.,Camosy,Camosy,,,,,,,false,,
 35379,camp_e,Elisabeth,Elisabeth,Camp,Camp,,,,,,,false,,
-35380,camp_jl,"Jr., Joseph L.","Jr., Joseph L.",Camp,Camp,,,,,,,false,,
+35380,camp_jl,"Jr., Joseph L.","Jr., Joseph L.",Camp,Camp,,,,,,,false,"{""Camp Jr., Joseph L.""}",
 35381,campagna,Norbert,Norbert,Campagna,Campagna,,,,,,,false,,
 35382,campagnac,E.T.,E.T.,Campagnac,Campagnac,,,,,,,false,,
 35383,campagnolo,Gilles,Gilles,Campagnolo,Campagnolo,,,,,,,false,,

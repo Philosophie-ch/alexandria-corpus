@@ -2522,6 +2522,8 @@ roland_jw:2013,1:mathematics,1
 roland_jw:2014,1:metaphilosophy,1
 roland_jw:2014,2:naturalism,2
 roland_jw:2016,1:mathematics,1
+rolandgosselin:1948,2:essence,2
+rolandgosselin:1948,3:essence_existence,3
 rolandmartin:2003,1:political_philosophy,1
 rolandmartin:2003,2:feminism,2
 rolf_b:1980,1:vagueness,1
@@ -2872,6 +2874,7 @@ rooney_jd:2013,3:teleological_argument,3
 rooney_jd:2015,1:religion,1
 rooney_jd:2015,2:theological_determinism,2
 rooney_jd:2015,3:predestination,3
+rooney_jd:2019,2:grounding,2
 rooney_jd:2022,1:complexity,1
 rooney_jd:2022,2:hylomorphism,2
 rooney_jd:2023,1:complexity,1
@@ -5034,6 +5037,7 @@ rota_m:2012,2:motion,2
 rota_m:2012a,1:causation,1
 rota_m:2012a,2:metaphysics_of_causality,2
 rota_m:2012a,3:efficient_cause,3
+rota_m:2012b,1:causation,1
 rota_m:2016,1:religion,1
 rota_m:2016,2:arguments_for_the_existence_of_god,2
 rota_m:2016,3:pascal_s_wager,3

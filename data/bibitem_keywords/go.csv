@@ -202,6 +202,8 @@ goddard_l:1992,1:logic,1
 goddard_nh:1993,1:psychology,1
 goddard_nh:1993,2:cognitive_science,2
 goddard_nh:1993,3:connectionism,3
+godden_dm-brenner:2010,1:rationality,1
+godden_dm-brenner:2010,2:disagreement,2
 godden_dm-griffin:2009,1:logic,1
 godden_dm-griffin:2009,2:history_of_logic,2
 godden_dm:2005,1:logic,1
@@ -397,6 +399,9 @@ goedel_k:1930b,1:logic,1
 goedel_k:1930b,2:first_order_logic,2
 goedel_k:1930c,1:logic,1
 goedel_k:1930c,2:first_order_logic,2
+goedel_k:1931,1:logic,1
+goedel_k:1931,2:in_completeness,2
+goedel_k:1931,3:goedel_s_theorem,3
 goedel_k:1931b,1:logic,1
 goedel_k:1931b,2:first_order_logic,2
 goedel_k:1931c,1:logic,1
@@ -467,8 +472,12 @@ goedel_k:1972b,2:un_decidability,2
 goedel_k:1980,1:mathematics,1
 goedel_k:1980,2:infinity,2
 goedel_k:1980,3:finitism,3
+goedel_k:1986,1:logic,1
+goedel_k:1986,2:history_of_logic,2
 goedel_k:1989,1:mathematics,1
 goedel_k:1989,2:arithmetic,2
+goedel_k:1995,1:logic,1
+goedel_k:1995,2:history_of_logic,2
 goehner-seidel:2013,1:ontology,1
 goehner-seidel:2013,2:particulars,2
 goehner:2017,1:method,1

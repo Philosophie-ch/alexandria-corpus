@@ -623,6 +623,8 @@ grandy_re-freund:2020,1:semantics,1
 grandy_re-freund:2020,2:sortals,2
 grandy_re-osherson:2008,1:language,1
 grandy_re-osherson:2008,2:indicative_conditionals,2
+grandy_re-warner:1986,1:representation,1
+grandy_re-warner:1986,2:speaker_meaning,2
 grandy_re:1967,1:science,1
 grandy_re:1967,2:confirmation,2
 grandy_re:1972,1:language,1
@@ -3848,6 +3850,8 @@ grove_p:2008,2:totality,2
 grove_p:2008,3:totality_facts,3
 grover_d-belnap_nd:1973,1:truth,1
 grover_d-belnap_nd:1973,2:deflationism_about_truth,2
+grover_d-etal:1975,1:truth,1
+grover_d-etal:1975,2:prosententialism,2
 grover_d:1972,1:ontology,1
 grover_d:1972,2:quantification,2
 grover_d:1972,3:propositional_quantifiers,3

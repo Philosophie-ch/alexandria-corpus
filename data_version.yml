@@ -1,5 +1,5 @@
 # Bump version and description before opening a PR to main.
 
-version: "11.alpha-10"
-description: "Tenth alpha release with v11 of the bibliography data, which still contains errors and inconsistencies, but lets us test the new data structure and API. Minor change w.r.t alpha-9 is that all data necessary to render properly the references of Demirli and Zenker (Dialectica 78-03-03) has been integrated, including Leibniz 1713 and its cited editions and Rodriguez-Pereyra 2014 and 2024."
+version: "11.alpha-11"
+description: "Eleventh alpha release with v11 of the bibliography data, which still contains errors and inconsistencies, but lets us test the new data structure and API. Changes w.r.t. alpha-10: all works cited in the Dialectica articles of 2020-2024 have been integrated, the records of these articles have been corrected (volume 78 still without page numbers), and Radu and Răzvan Diaconescu are now two separate authors."
 
