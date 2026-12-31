@@ -80,7 +80,7 @@ id,entry_type,bibkey,options,shorthand,date_year,pubstate,title_latex,title_unic
 119397,incollection,myrdal_g:1987,,,1987,,Utilitarianism and Modern Economics,Utilitarianism and Modern Economics,,,feiwel:1987,,,,,,273--280,273,,,,,,,,,,,,,,,,,,,english,false,,,myrdal_g,,,1:social_sciences;2:social_choice_theory
 119398,book,myrho_f:1926,,,1926,,"Kritizismus.~Eine Sammlung von Beitr{\""a}gen aus der Welt des Neu-Kantianismus",Kritizismus. Eine Sammlung von Beiträgen aus der Welt des Neu-Kantianismus,"Kritizismus.~Eine Sammlung von Beitr{\""a}gen aus der Welt des Neu-Kantianismus",Kritizismus. Eine Sammlung von Beiträgen aus der Welt des Neu-Kantianismus,,,,,,,,,,,Berlin,,,r-heise,,,,,,,,,,,,,german,false,,,,myrho_f,,1:history_of_philosophy
 119399,incollection,myrickfreeman:2001,,,2001,,Economics,Economics,,,jamieson_d:2001,,,,,,277--290,277,,,,,,,,,,,,,,,,,,,english,false,,,myrickfreeman,,,1:economics
-119400,incollection,myro:1986,,,1986,,Identity and Time,Identity and Time,,,,,,,,,383--409,383,,,,,,,,,,,,,,,,,,,english,false,,,myro,,,1:time;2:persistence
+119400,incollection,myro:1986,,,1986,,Identity and Time,Identity and Time,,,grandy_re-warner:1986,,,,,,383--409,383,,,,,,,,,,,,,,,,,,,english,false,,,myro,,,1:time;2:persistence
 119401,incollection,myro:1986a,,,1986,,Time and Essence,Time and Essence,,,,,,,,,331--341,331,,,,,,,,,,,,,,,,,,,english,false,,,myro,,,2:essence
 119402,incollection,myro:1993,,,1993,,Thinking,Thinking,,,robinson_how:1993,,,,,,27--38,27,,,,,,,,,,,,,,,,,,,english,false,,,myro,,,
 119403,incollection,myro:1993a,,,1993,,Aspects of Acceptability,Aspects of Acceptability,,,wagner_sj-warner:1993,,,,,,197--210,197,,,,,,,,,,,,,,,,,,,english,false,,,myro,,,1:metaphilosophy

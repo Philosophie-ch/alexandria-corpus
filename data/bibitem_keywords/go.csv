@@ -402,6 +402,9 @@ goedel_k:1930c,2:first_order_logic,2
 goedel_k:1931,1:logic,1
 goedel_k:1931,2:in_completeness,2
 goedel_k:1931,3:goedel_s_theorem,3
+goedel_k:1931a,1:logic,1
+goedel_k:1931a,2:in_completeness,2
+goedel_k:1931a,3:goedel_s_theorem,3
 goedel_k:1931b,1:logic,1
 goedel_k:1931b,2:first_order_logic,2
 goedel_k:1931c,1:logic,1
@@ -476,6 +479,8 @@ goedel_k:1986,1:logic,1
 goedel_k:1986,2:history_of_logic,2
 goedel_k:1989,1:mathematics,1
 goedel_k:1989,2:arithmetic,2
+goedel_k:1990,1:logic,1
+goedel_k:1990,2:history_of_logic,2
 goedel_k:1995,1:logic,1
 goedel_k:1995,2:history_of_logic,2
 goehner-seidel:2013,1:ontology,1

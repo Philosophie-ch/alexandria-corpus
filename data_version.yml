@@ -1,5 +1,5 @@
 # Bump version and description before opening a PR to main.
 
-version: "11.alpha-11"
-description: "Eleventh alpha release with v11 of the bibliography data, which still contains errors and inconsistencies, but lets us test the new data structure and API. Changes w.r.t. alpha-10: all works cited in the Dialectica articles of 2020-2024 have been integrated, the records of these articles have been corrected (volume 78 still without page numbers), and Radu and Răzvan Diaconescu are now two separate authors."
+version: "11.alpha-12"
+description: "Twelfth alpha release with v11 of the bibliography data, which still contains errors and inconsistencies, but lets us test the new data structure and API. Changes w.r.t. alpha-11: six works mentioned in the references of the Dialectica articles of 2020-2023 have been added, and 77 chapters are linked to their books again."
 
