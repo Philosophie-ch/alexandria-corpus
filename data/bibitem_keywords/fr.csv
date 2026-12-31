@@ -2113,6 +2113,12 @@ fretz:1992,1:history_of_philosophy,1
 fretz:2003,1:religion,1
 freud:1901,1:information,1
 freud:1901a,1:information,1
+freud:1917,1:psychology,1
+freud:1917,2:psychoanalysis,2
+freud:1922,1:psychology,1
+freud:1922,2:psychoanalysis,2
+freud:1929,1:psychology,1
+freud:1929,2:psychoanalysis,2
 freud:2005,1:political_philosophy,1
 freudenberger_s:2003,1:political_philosophy,1
 freudenberger_s:2003,2:feminism,2
@@ -3361,6 +3367,7 @@ frosh:2011,2:self,2
 frosh:2011,3:narrative_self,3
 frost_gr:2013,1:modality,1
 frost_gr:2013,2:grounding_of_modality,2
+frost_gr:2022,1:causation,1
 frost_k:2013,1:action,1
 frost_k:2013,2:metaphysics_of_action,2
 frost_k:2014,1:representation,1

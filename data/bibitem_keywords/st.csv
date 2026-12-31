@@ -1701,6 +1701,7 @@ stein_ed:1922,1:psychology,1
 stein_ed:1925,1:political_philosophy,1
 stein_g:1981,1:linguistics,1
 stein_g:1981,2:lexicon,2
+stein_h:1967,1:space_spacetime,1
 stein_h:1968,1:space_spacetime,1
 stein_h:1970,1:space_spacetime,1
 stein_h:1970a,1:space_spacetime,1
@@ -6321,6 +6322,7 @@ stump_e-kretzmann:1995,3:divine_omniscience,3
 stump_e-kretzmann:2001,1:history_of_philosophy,1
 stump_e-kretzmann:2001a,1:history_of_philosophy,1
 stump_e-murray:1998,1:religion,1
+stump_e-white:2022,1:history_of_philosophy,1
 stump_e:1974,1:argumentation,1
 stump_e:1974,2:informal_logic,2
 stump_e:1982,1:logic,1
@@ -6364,6 +6366,7 @@ stump_e:2001,2:free_will,2
 stump_e:2002a,1:action,1
 stump_e:2002a,2:agency,2
 stump_e:2002a,3:control,3
+stump_e:2003,1:history_of_philosophy,1
 stump_e:2003b,1:religion,1
 stump_e:2003b,2:god,2
 stump_e:2003b,3:trinity,3

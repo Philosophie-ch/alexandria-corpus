@@ -3621,7 +3621,7 @@ id,author_key,given_name_latex,given_name_unicode,family_name_latex,family_name_
 75987,silva_i,Ignacio,Ignacio,Silva,Silva,,,,,,,false,,
 75988,silva_jf,Jos{\'e} Filipe,José Filipe,Silva,Silva,,,,,,,false,,
 75989,silva_jr,J.R.,J.R.,Silva,Silva,,,,,,,false,,
-75990,silva_p,"Jr., Paul","Jr., Paul",Silva,Silva,,,,,,,false,,
+75990,silva_p,"Jr., Paul","Jr., Paul",Silva,Silva,,,,,,,false,"{""Silva Jr., Paul""}",
 75991,silva_r,Ricardo,Ricardo,Silva,Silva,,,,,,,false,,
 75992,silva_ru,Rui,Rui,Silva,Silva,,,,,,,false,,
 75993,silvadechoudens,J.R.,J.R.,Silvade Choudens,Silvade Choudens,,,,,,,false,,

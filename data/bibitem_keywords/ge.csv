@@ -998,6 +998,15 @@ gentry_g:1947,1:representation,1
 gentry_g:1947,2:natural_meaning,2
 gentry_g:1947,3:signs,3
 gentry_ge-pollok:2019,2:imagination,2
+gentzen:1935,1:logic,1
+gentzen:1935,2:natural_deduction,2
+gentzen:1935,3:gentzen,3
+gentzen:1969,1:logic,1
+gentzen:1969,2:natural_deduction,2
+gentzen:1969,3:gentzen,3
+gentzen:1969a,1:logic,1
+gentzen:1969d,1:logic,1
+gentzen:1969d,2:natural_deduction,2
 gentzler:1994,1:method,1
 gentzler:1994,2:elenchos,2
 gentzler:1995,1:metaphilosophy,1
@@ -1823,6 +1832,8 @@ gethmann:2011a,1:metaphilosophy,1
 gethmannsiefert:2010,1:representation,1
 gethmannsiefert:2010,2:meaning_theories,2
 gethmannsiefert:2010,3:interpretationism,3
+gettier:1963,1:knowledge,1
+gettier:1963,2:gettier_cases,2
 geulen_e:2006,1:feeling,1
 geulen_e:2006,2:friendship,2
 geulen_e:2006,3:love,3

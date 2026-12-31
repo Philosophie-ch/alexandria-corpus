@@ -2552,6 +2552,8 @@ davidson_d:1984b,2:convention,2
 davidson_d:1984c,1:action,1
 davidson_d:1984c,2:akrasia,2
 davidson_d:1985a,1:rationality,1
+davidson_d:1986,1:representation,1
+davidson_d:1986,2:speaker_meaning,2
 davidson_d:1986a,1:decision_theory,1
 davidson_d:1986a,2:preference,2
 davidson_d:1986a,3:utility,3
@@ -2741,8 +2743,10 @@ davies_al:2010,3:variables,3
 davies_ama-etal:2009,1:knowledge,1
 davies_ama-etal:2009,2:self_knowledge,2
 davies_ama-etal:2009,3:self_deception,3
+davies_b-stump:2012,1:history_of_philosophy,1
 davies_b:1982,1:religion,1
 davies_b:1985,1:religion,1
+davies_b:1993,1:history_of_philosophy,1
 davies_b:1993a,1:religion,1
 davies_b:1998,1:religion,1
 davies_b:1998a,1:religion,1

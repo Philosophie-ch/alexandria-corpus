@@ -777,6 +777,8 @@ decruz:2022a,1:religion,1
 decruz:2022a,2:science_and_religion,2
 decultot:2018,1:history_of_philosophy,1
 decyk:2000,1:aesthetics,1
+dedekind:1872,1:mathematics,1
+dedekind:1872,2:arithmetic,2
 dedekind:1877,1:mathematics,1
 dedekind:1877,2:history_of_mathematics,2
 dedekind:1888,1:mathematics,1
@@ -3169,6 +3171,8 @@ dennett:2002b,2:behaviourism,2
 dennett:2002c,1:biology,1
 dennett:2002c,2:evolution,2
 dennett:2002c,3:evolution_of_altruism,3
+dennett:2003,1:determinism,1
+dennett:2003,2:free_will,2
 dennett:2004,1:political_philosophy,1
 dennett:2004,2:liberty,2
 dennett:2004a,1:science,1
@@ -4004,6 +4008,8 @@ desanti_jt:1975,1:science,1
 desanti_jt:1975a,1:mathematics,1
 desantillana-zilsel:1941,1:metaphysics,1
 desantillana-zilsel:1941,2:metametaphysics,2
+desantillana:1955,1:science,1
+desantillana:1955,2:history_of_science,2
 desantillana:1959,1:aesthetics,1
 desantillana:1963,1:science,1
 desantillana:1963,2:history_of_science,2

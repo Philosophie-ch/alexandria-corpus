@@ -530,6 +530,7 @@ afejuku:2005a,tymieniecka:2005a,depends_on
 afejuku:2007,tymieniecka:2007b,depends_on
 afejuku:2016,tymieniecka-truttycoohill:2016,depends_on
 afejuku:2021,hornbuckle-etal:2021,depends_on
+afonso:2023,klima_g:2023,depends_on
 aga_n-etal:2021,focquaert_f-etal:2021,depends_on
 agacinski:2000,bourgeois_b-havet:2000,depends_on
 agamben:2017,meierhenrich-simons:2017,depends_on
@@ -2087,6 +2088,7 @@ anscombe:1965c,bambrough_r:1965,depends_on
 anscombe:1966,anscombe:1981,further_ref
 anscombe:1967,anscombe:1981a,further_ref
 anscombe:1967a,anscombe:2005,further_ref
+anscombe:1968,anscombe:1959,further_ref
 anscombe:1968,klemke_ed:1968,depends_on
 anscombe:1969,anscombe:1981a,further_ref
 anscombe:1971,anscombe:1981a,further_ref
@@ -2327,6 +2329,12 @@ aquila:2002,abela:2002,further_ref
 aquila:2015,waxman_w:2013,further_ref
 aquila:2016,emundts-sedgwick:2016,depends_on
 aquilon_p:1976,margolin:1976,depends_on
+aquinas:1926,aquinas:1933,further_ref
+aquinas:1933,aquinas:1926,further_ref
+aquinas:1955a,aquinas:1959a,further_ref
+aquinas:1959a,aquinas:1955a,further_ref
+aquinas:1968b,aquinas:1968a,depends_on
+aquinas:1976a,aquinas:1976,depends_on
 aquinas:1976i,aquinas:1976,depends_on
 aquino_fd:2012,gavrilyuk_pl-coakley:2012,depends_on
 aquino_k:2020,solomos_j:2020,depends_on
@@ -3442,6 +3450,8 @@ ayer:1970b,ayer:1984,further_ref
 ayer:1970b,wood_op-pichter:1970,depends_on
 ayer:1973a,ayer:1972,further_ref
 ayer:1973b,ayer:1984,further_ref
+ayer:1973c,ayer:1984,further_ref
+ayer:1973c,vesey_gna:1973,depends_on
 ayer:1975,ayer:1984,further_ref
 ayer:1975,kasher_a:1976,further_ref
 ayer:1977,ayer:1984,further_ref
@@ -5144,17 +5154,25 @@ barwise:1975,barwise:2016,further_ref
 barwise:1977a,barwise:1977,depends_on
 barwise:1977b,butts_re-hintikka:1977,depends_on
 barwise:1980,agazzi_ev:1980,depends_on
+barwise:1981,barwise:1989,further_ref
 barwise:1983,dretske:1981,further_ref
 barwise:1985a,barwise-feferman:1985,depends_on
+barwise:1986,barwise:1989,further_ref
 barwise:1986,traugott-etal:1986,depends_on
+barwise:1986a,barwise:1989,further_ref
 barwise:1986a,marcus_rb-etal:1986,depends_on
+barwise:1986b,barwise:1989,further_ref
 barwise:1986b,fodor_ja:1986a,further_ref
 barwise:1986c,stalnaker_rc:1984,further_ref
+barwise:1986d,barwise:1989,further_ref
 barwise:1986d,paris_jb-etal:1986,depends_on
+barwise:1986e,barwise:1989,further_ref
 barwise:1986e,eco-etal:1988,further_ref
+barwise:1987,barwise:1989,further_ref
 barwise:1987,vonstechow-wunderlich:1991,further_ref
 barwise:1987a,barwise:1988a,further_ref
 barwise:1987b,gaerdenfors:1987a,depends_on
+barwise:1988,barwise:1989,further_ref
 barwise:1988a,vardi:1988,depends_on
 barwise:1990,dunn_mj-gupta:1990,depends_on
 barwise:1993,aczel-etal:1993,depends_on
@@ -5383,6 +5401,7 @@ baumgartner_je-etal:1978,macintyre_a-etal:1978,depends_on
 baumgartner_je:1977,butts_re-hintikka:1977,depends_on
 baumgartner_m:2006,kersten_n-rose:2006,depends_on
 baumgartner_m:2010b,conrad_sj-imhof:2010,depends_on
+baumgartner_m:2018a,sober:2015,further_ref
 baumgartner_p-furbach:1998,bibel-schmidt:1998,depends_on
 baumgartner_p-peterman:1998,bibel-schmidt:1998,depends_on
 baumgartner_w-pasquerella:2004,jacquette:2004,depends_on
@@ -5421,6 +5440,8 @@ baxter_b:2006,hailwood:2006,further_ref
 baxter_d:1996,mander:1996,depends_on
 baxter_d:2000a,kanamori:2000,depends_on
 baxter_d:2006,traiger:2006,depends_on
+baxter_d:2009,baxter_d:2007,further_ref
+baxter_d:2009a,baxter_d:2007,further_ref
 baxter_d:2009a,falkenstein:2009,further_ref
 baxter_d:2009a,garrett_d:2009,further_ref
 baxter_d:2009a,perry_j:2009a,further_ref
@@ -11185,6 +11206,9 @@ browder:1988,aspray_w-kitcher:1988,depends_on
 brower_je-rea:2005,mccall_t-rea:2009,further_ref
 brower_je-rea:2005,rea_mc:2009,further_ref
 brower_je:2009,flint-rea:2009,depends_on
+brower_je:2012,davies_b-stump:2012,depends_on
+brower_je:2017,pasnau:2017,depends_on
+brower_je:2022,stump_e-white:2022,depends_on
 browertoland:2013,pasnau:2013,depends_on
 browertoland:2013a,bolyard-keele:2013,depends_on
 browertoland:2015,klima_g:2015,depends_on
@@ -13633,6 +13657,7 @@ carmichael_c:2013,kabasenche-etal:2013,depends_on
 carmo-jones:1997,nute:1997,depends_on
 carmo-jones:2002,gabbay_dm-guenther:2002c,depends_on
 carmody:2007,cappelen-lepore:2005,further_ref
+carnap-etal:1931,goedel_k:1986,further_ref
 carnap:1928,george_r:1967,further_ref
 carnap:1928a,george_r:1967,further_ref
 carnap:1930,ayer:1959,further_ref
@@ -14354,6 +14379,7 @@ castaneda:1976c,loux:1976b,further_ref
 castaneda:1979,castaneda:1989,further_ref
 castaneda:1980a,vaninwagen:1980,depends_on
 castaneda:1981a,hilpinen:1981,depends_on
+castaneda:1982a,hooker_m:1982,depends_on
 castaneda:1984a,peczenik-etal:1984,depends_on
 castaneda:1985a,castaneda:1989,further_ref
 castaneda:1985a,jacobi_k-pape:1990,further_ref
@@ -19705,7 +19731,10 @@ davidson_d:1980b,davidson_d:1967,further_ref
 davidson_d:1980b,davidson_d:1980,depends_on
 davidson_d:1982b,davidson_d:2004,further_ref
 davidson_d:1983,henrich_d:1983,depends_on
+davidson_d:1983,lepore:1986,further_ref
 davidson_d:1985a,davidson_d:2004,further_ref
+davidson_d:1986,grandy_re-warner:1986,further_ref
+davidson_d:1986,lepore:1986,depends_on
 davidson_d:1986a,davidson_d:2004,further_ref
 davidson_d:1986a,elster-hylland:1986,depends_on
 davidson_d:1986b,davidson_d:2004,further_ref
@@ -19767,6 +19796,7 @@ davidson_sc:2000,kronegger-tymieniecka:2000,depends_on
 davie_g:1987,mulligan_k:1987,depends_on
 davies_a:2018,collins_jo-dobler:2018,depends_on
 davies_ama-etal:2009,bayne_tm-fernandez:2009,depends_on
+davies_b:1982,davies_b:1993,further_ref
 davies_b:1993a,davies_b:1982,further_ref
 davies_b:1998a,davies_b:1998,depends_on
 davies_b:1998b,davies_b:1998,depends_on
@@ -20051,6 +20081,7 @@ dealmeida_rg:2018,dealmeida_rg-gleitman:2018,depends_on
 dean_j:2006,dryzek-etal:2006,depends_on
 dean_js:2001,tymieniecka:2001,depends_on
 dean_js:2002,tymieniecka:2002d,depends_on
+dean_ma:2020,asta:2018,further_ref
 dean_mi:2020,schwarzkopf_s:2020,depends_on
 dean_r:2011,roth_k-surprenant:2011,depends_on
 dean_tl-etal:1993,fikes-lehnert:1993,depends_on
@@ -20214,6 +20245,9 @@ decruz:2019,oppy:2019,depends_on
 decruz:2020,panchuk_m-rea:2020,depends_on
 decruz:2021,midwest:2021,depends_on
 decultot:2018,dahlstrom:2018,depends_on
+dedekind:1872,dedekind:1963,further_ref
+dedekind:1872,ewald_wb:1996a,further_ref
+dedekind:1872,muellerstach_s:2017,further_ref
 dedekind:1877,ewald_wb:1996a,further_ref
 dedekind:1888,dedekind:1901,further_ref
 dedekind:1888,ewald_wb:1996a,further_ref
@@ -20896,6 +20930,7 @@ dennett:2002,clark_an:2002a,further_ref
 dennett:2002a,clapin:2002,depends_on
 dennett:2002c,sober-wilson:1998,further_ref
 dennett:2004a,dupre_j:2001,further_ref
+dennett:2005a,dennett:2003,further_ref
 dennett:2006a,keeley:2006,depends_on
 dennett:2007,alter_t-walter:2007,depends_on
 dennett:2007a,martin_mi:2007,depends_on
@@ -24380,6 +24415,7 @@ elga:2010a,feldman_rh-warfield:2010,depends_on
 elgardo-stainton:2002,travis_c:2000,further_ref
 elgin_cz:1984,cohen_rs-wartofsky:1984a,depends_on
 elgin_cz:1989,krausz:1989,depends_on
+elgin_cz:1992,lewis_dk:1991,further_ref
 elgin_cz:1994,levialdi-bernadelli:1994,depends_on
 elgin_cz:1995a,radman_z:1995,depends_on
 elgin_cz:1996a,abel_g-sandkuehler:1996,depends_on
@@ -25570,6 +25606,7 @@ falkenstein:2001,langton_r:1998,further_ref
 falkenstein:2005,bird_g:2005,depends_on
 falkenstein:2006,traiger:2006,depends_on
 falkenstein:2006a,cuneo_t-vanwoudenberg:2006,depends_on
+falkenstein:2009,baxter_d:2007,further_ref
 falkenstein:2012,bailey_a-obrien:2012,depends_on
 falkenstein:2013,dyke_h-bardon:2013,depends_on
 falkenstein:2014,garrett_a:2014,depends_on
@@ -25626,6 +25663,7 @@ fantl-mcgrath:2019,gendler-hawthorne:2019,depends_on
 fantl:2008a,rosenberg_jf:2002,further_ref
 fantl:2013,gendler-hawthorne:2013,depends_on
 fantl:2015a,williams_mi:2015a,further_ref
+fantoli_a:1994,fantoli_a:1993,further_ref
 fara_dg:2003,beall:2003,depends_on
 fara_dg:2003a,phil-perspectives:2003,depends_on
 fara_dg:2006,phil-issues:2006,depends_on
@@ -26930,6 +26968,7 @@ fischer_jm:2000,kane_r:1996,further_ref
 fischer_jm:2002,buss_s-overton:2002,depends_on
 fischer_jm:2002a,kane_r:2002,depends_on
 fischer_jm:2004,campbell_jk-etal:2004,depends_on
+fischer_jm:2005,dennett:2003,further_ref
 fischer_jm:2006a,copp_d:2006,depends_on
 fischer_jm:2008,kvanvig:2008,depends_on
 fischer_jm:2009a,timpe:2009,depends_on
@@ -27845,6 +27884,7 @@ forrai_g:2005,forrai_g-kampis:2005,depends_on
 forrest_bm-wallace:1991,domany-etal:1991,depends_on
 forrest_p-etal:2014,oppy-trakakis:2014a,depends_on
 forrest_p:1986b,lewis_dk:1986f,further_ref
+forrest_p:1991,lewis_dk:1991,further_ref
 forrest_p:1991a,campbell_kei:1990,further_ref
 forrest_p:1992a,vanfraassen:1991,further_ref
 forrest_p:1992c,clark_kj:1992,depends_on
@@ -28737,6 +28777,9 @@ fretheim-dommelen:1999,bouquet_p-etal:1999,depends_on
 fretheim:1987,verschueren-bertuccellipapi:1987,depends_on
 fretz:1992,howells_c:1992,depends_on
 fretz:2003,schumacher_bn:2003,depends_on
+freud:1922,freud:1917,further_ref
+freud:1929,freud:1917,further_ref
+freud:1929,freud:1922,further_ref
 freudenberger_s:2003,code_l:2003,depends_on
 freudenthal_g:1988,ullmannmargalit:1988,depends_on
 freudenthal_g:2009,heidelberger_m-schiemann:2009,depends_on
@@ -30027,6 +30070,7 @@ garrett_d:2004b,alanen-witt:2004,depends_on
 garrett_d:2006a,traiger:2006,depends_on
 garrett_d:2008,garber_d-longuenesse:2008,depends_on
 garrett_d:2008a,radcliffe_es:2008,depends_on
+garrett_d:2009,baxter_d:2007,further_ref
 garrett_d:2009b,beebee-etal:2009,depends_on
 garrett_d:2012,bridges_j-etal:2012,depends_on
 garrett_d:2016,russell_p:2016,depends_on
@@ -30614,6 +30658,9 @@ gentner-boroditsky:2001,bowerman-levinson:2001,depends_on
 gentner-etal:1988,helman_dh:1988,depends_on
 gentner-jeziorski:1993,ortony:1993,depends_on
 gentner-maravilla:2018,ball_lj-thompson:2018,depends_on
+gentzen:1935,gentzen:1969,further_ref
+gentzen:1969d,gentzen:1935,further_ref
+gentzen:1969d,gentzen:1969a,depends_on
 gentzler:1995a,bobonich:1995a,further_ref
 gentzler:1996,mccabe_mm:1994,further_ref
 georgalis:1989,searle_jr-vanderveken:1985,further_ref
@@ -31476,6 +31523,7 @@ girard_f:2000,bourgeois_b-havet:2000,depends_on
 girard_jy:1971,fenstad:1971,depends_on
 girard_jy:1977,butts_re-hintikka:1977,depends_on
 girard_jy:1982,cohen_lj-etal:1982,depends_on
+girard_jy:1989,goedel_k:1931,further_ref
 girard_jy:1989,scherrer_jp:1989,depends_on
 girard_jy:2012,dybjer-etal:2012,depends_on
 girard_p-etal:2012,bolander-etal:2012,depends_on
@@ -31837,14 +31885,26 @@ goecke:2012b,goecke:2012,depends_on
 goecke:2014a,aranyosi_i:2013a,further_ref
 goecke:2020,bruentrup-etal:2020,depends_on
 goedde:2012,lohmar_d-brudzinska:2012,depends_on
+goedel_k:1930,goedel_k:1986,further_ref
 goedel_k:1930,vanheijenoort:1967,further_ref
+goedel_k:1930a,goedel_k:1986,further_ref
 goedel_k:1930a,vanheijenoort:1967,further_ref
+goedel_k:1930c,goedel_k:1986,further_ref
 goedel_k:1930c,menger_k:1998,further_ref
+goedel_k:1931,goedel_k:1986,further_ref
+goedel_k:1931,vanheijenoort:1967,further_ref
+goedel_k:1931c,goedel_k:1986,further_ref
 goedel_k:1931c,menger_k:1998,further_ref
 goedel_k:1931c,vanheijenoort:1967,further_ref
+goedel_k:1932,goedel_k:1986,further_ref
+goedel_k:1932a,goedel_k:1986,further_ref
 goedel_k:1932a,menger_k:1998,further_ref
+goedel_k:1933a,goedel_k:1986,further_ref
 goedel_k:1933a,menger_k:1998,further_ref
+goedel_k:1933b,goedel_k:1986,further_ref
 goedel_k:1934,davis_m:1965,further_ref
+goedel_k:1934,goedel_k:1986,further_ref
+goedel_k:1936,goedel_k:1986,further_ref
 goedel_k:1936,menger_k:1998,further_ref
 goedel_k:1940,goedel_k:1951a,further_ref
 goedel_k:1940,goedel_k:1966,further_ref
@@ -31854,11 +31914,13 @@ goedel_k:1946,davis_m:1965,depends_on
 goedel_k:1947,benacerraf-putnam:1964,further_ref
 goedel_k:1958,goedel_k:1980,further_ref
 goedel_k:1965,davis_m:1965,depends_on
+goedel_k:1965,goedel_k:1931,further_ref
 goedel_k:1965a,davis_m:1965,depends_on
 goedel_k:1965a,goedel_k:1933,further_ref
 goedel_k:1965b,davis_m:1965,depends_on
 goedel_k:1972a,goedel_k:1930,further_ref
 goedel_k:1972a,largeault:1972,depends_on
+goedel_k:1989,goedel_k:1931,further_ref
 goedel_k:1989,scherrer_jp:1989,depends_on
 goedel_k:1996,nemeth_e-stadler:1996,depends_on
 goehner-seidel:2013,kaiser_mi-seide:2013,depends_on
@@ -33930,6 +33992,7 @@ grove_aj:1992,nebel_b-etal:1992,depends_on
 grove_p:2008,stolzenberg_j-etal:2008,depends_on
 grover_d-belnap_nd:1973,grover_d:1992,further_ref
 grover_d-belnap_nd:1973,leblanc_h:1973,depends_on
+grover_d-etal:1975,grover_d:1992,further_ref
 grover_d:1972,grover_d:1992,further_ref
 grover_d:1973,grover_d:1992,further_ref
 grover_d:1973,leblanc_h:1973,depends_on
@@ -36415,6 +36478,7 @@ hart_hla:1961,hart_hla:2012,further_ref
 hart_hla:1961a,guest_ac:1961,depends_on
 hart_hla:1961a,hart_hla:1968,further_ref
 hart_hla:1962,hart_hla:1968,further_ref
+hart_hla:1963a,hart_hla:1983,further_ref
 hart_hla:1963b,hart_hla:1983,further_ref
 hart_hla:1963c,summers_rs:1971,further_ref
 hart_hla:1964,hart_hla:1983,further_ref
@@ -38366,6 +38430,7 @@ higginbotham:1980,partee:1976,further_ref
 higginbotham:1982a,hintikka_j:1982a,further_ref
 higginbotham:1983a,cauman-etal:1983,depends_on
 higginbotham:1985,lepore:1987,further_ref
+higginbotham:1986,lepore:1986,depends_on
 higginbotham:1987,reuland-termeulen:1987,depends_on
 higginbotham:1987a,garfield:1987,depends_on
 higginbotham:1988b,kempson:1988,depends_on
@@ -40983,6 +41048,7 @@ hughes_f:1998,parret:1998,depends_on
 hughes_f:2017a,altman_mc:2017,depends_on
 hughes_ge:1949a,findlay_jn:1948,further_ref
 hughes_ge:1958,melden_ai:1958,depends_on
+hughes_ge:1989,corsi_g-etal:1989,depends_on
 hughes_gj:1998a,davies_b:1998,depends_on
 hughes_gj:2001,hughes_gj:2013,further_ref
 hughes_gj:2004,oderberg-chappell:2004,depends_on
@@ -43281,6 +43347,7 @@ johnston_mi-etal:2002,scott_dr-badia:2002,depends_on
 johnston_pk:1998,hameroff-etal:1998,depends_on
 johnston_rk:2013,manning_rr:2013,depends_on
 johnston_rk:2014,brown_fb:2014,depends_on
+johnston_s:2017,beziau-basti:2017,depends_on
 johnston_s:2021,cross_ri-paasch:2021,depends_on
 johnston_st:2006,clucas:2006,depends_on
 johnstone_g:2021,focquaert_f-etal:2021,depends_on
@@ -48412,6 +48479,7 @@ kwiatkowski_t:1993,coniglione-etal:1993,depends_on
 kwock:1997,cardie-weischedel:1997,depends_on
 kwon_j:2005,tymieniecka:2005b,depends_on
 kwong_oy:1998,harabagiu:1998,depends_on
+kyburg_he:1970a,swain_m:1970,depends_on
 kydland_fe-prescott:1991,hoover_kd:1995,further_ref
 kymlicka:1989,weithman:1999,further_ref
 kymlicka:1990,kymlicka:2002,further_ref
@@ -50096,6 +50164,9 @@ leib:2001,tymieniecka:2001a,depends_on
 leibenstein:1987,feiwel:1987,depends_on
 leiber_t:1997,schummer:1996,further_ref
 leiber_t:1997a,meggle:1997b,depends_on
+leibniz:1713,leibniz:1885,further_ref
+leibniz:1713,leibniz:1996d,further_ref
+leibniz:1885,leibniz:1965,further_ref
 leibowitz_ud-sinclair:2016a,leibowitz_ud-sinclair:2016,depends_on
 leichsenring_j:2017,haehnel_m:2017,depends_on
 leiden:2007,addis_l-etal:2007,depends_on
@@ -50521,6 +50592,7 @@ lerner_j-pinkal:1995,simons_m-galloway:1995,depends_on
 lerner_jy-zimmermann:1983,baeuerle_r-etal:1983,depends_on
 lerner_jy-zimmermann:1991,vonstechow-wunderlich:1991,depends_on
 lerner_mp:1976,margolin:1976,depends_on
+lerner_mp:2005,mcmullin_e:2005,depends_on
 lerner_re:2011,canning_j-etal:2011,depends_on
 lerner_rrp:2021,desantis_d-etal:2021,depends_on
 lernould_a:2000,bechtle_g-omeara:2000,depends_on
@@ -50972,12 +51044,15 @@ lewis_ci:1948,swartz_rj:1965a,further_ref
 lewis_ci:1951,henle_p-etal:1951,depends_on
 lewis_cmi:1991,barwise-etal:1991,depends_on
 lewis_dk-langton:1998,francescotti:2014,further_ref
+lewis_dk-langton:1998,lewis_dk:1999,further_ref
 lewis_dk-langton:2001,marshall_d-parsons:2001,further_ref
 lewis_dk-langton:2002,lewis_dk-langton:1998,further_ref
 lewis_dk-lewis:1970,lewis_dk:1983,further_ref
 lewis_dk-lewis:1998,casati_r-varzi:1999,further_ref
+lewis_dk-lewis:1998,lewis_dk:1999,further_ref
 lewis_dk-rosen:2003,lewis_dk:2003,further_ref
 lewis_dk:1966,lewis_dk:1983,further_ref
+lewis_dk:1966a,lewis_dk:1999,further_ref
 lewis_dk:1968,lewis_dk:1983,further_ref
 lewis_dk:1968,lewis_dk:1983f,further_ref
 lewis_dk:1969,lewis_dk:2002a,further_ref
@@ -50990,6 +51065,7 @@ lewis_dk:1970a,partee:1976,further_ref
 lewis_dk:1970b,lewis_dk:1983,further_ref
 lewis_dk:1971,lewis_dk:1983,further_ref
 lewis_dk:1972,block_n:1980,further_ref
+lewis_dk:1972,lewis_dk:1999,further_ref
 lewis_dk:1972,rosenthal_dm:1991,further_ref
 lewis_dk:1972a,lewis_dk:1986a,further_ref
 lewis_dk:1973,lewis_dk:2001c,further_ref
@@ -51036,10 +51112,14 @@ lewis_dk:1980c,block_n:1980,depends_on
 lewis_dk:1980c,putnam_h:1967b,further_ref
 lewis_dk:1981,lewis_dk:1986a,further_ref
 lewis_dk:1981,lewis_dk:1986m,further_ref
+lewis_dk:1981a,lewis_dk:1999,further_ref
 lewis_dk:1981b,lewis_dk:1986a,further_ref
 lewis_dk:1981d,kanger-oehman:1981,depends_on
 lewis_dk:1982a,pauli_t:1982,depends_on
 lewis_dk:1983a,landman_f-veltman:1984,further_ref
+lewis_dk:1983a,lewis_dk:1999,further_ref
+lewis_dk:1983b,lewis_dk:1999,further_ref
+lewis_dk:1983c,lewis_dk:1999,further_ref
 lewis_dk:1983f,lewis_dk:1968,further_ref
 lewis_dk:1983f,lewis_dk:1983,depends_on
 lewis_dk:1983g,lewis_dk:1976,further_ref
@@ -51054,12 +51134,15 @@ lewis_dk:1983k,lewis_dk:1970a,further_ref
 lewis_dk:1983k,lewis_dk:1983,depends_on
 lewis_dk:1983l,lewis_dk:1978,further_ref
 lewis_dk:1983l,lewis_dk:1983,depends_on
+lewis_dk:1984,lewis_dk:1999,further_ref
 lewis_dk:1984a,maclean_d:1984,depends_on
 lewis_dk:1984b,lewis_dk:1970a,further_ref
 lewis_dk:1984c,lewis_dk:1976,further_ref
 lewis_dk:1986b,lewis_dk:1986a,depends_on
 lewis_dk:1986c,lewis_dk:1986a,depends_on
 lewis_dk:1986e,forrest_p-armstrong:1984,further_ref
+lewis_dk:1986e,lewis_dk:1999,further_ref
+lewis_dk:1986f,lewis_dk:1999,further_ref
 lewis_dk:1986h,lewis_dk:1976b,further_ref
 lewis_dk:1986h,lewis_dk:1986a,depends_on
 lewis_dk:1986i,lewis_dk:1973b,further_ref
@@ -51072,19 +51155,34 @@ lewis_dk:1986l,lewis_dk:1980b,further_ref
 lewis_dk:1986l,lewis_dk:1986a,depends_on
 lewis_dk:1986m,lewis_dk:1981,further_ref
 lewis_dk:1986m,lewis_dk:1986a,depends_on
+lewis_dk:1988,lewis_dk:1999,further_ref
 lewis_dk:1988,lowe_ej:1987,further_ref
 lewis_dk:1988a,keefe_r-smith:1996,further_ref
+lewis_dk:1988f,lewis_dk:1999,further_ref
 lewis_dk:1988f,ludlow_p-etal:2004,further_ref
 lewis_dk:1989a,bigelow:1988,further_ref
+lewis_dk:1990,lewis_dk:1999,further_ref
 lewis_dk:1992,armstrong_dm:1989,further_ref
+lewis_dk:1992,lewis_dk:1999,further_ref
 lewis_dk:1993,bacon_j-etal:1993,depends_on
+lewis_dk:1993,lewis_dk:1999,further_ref
 lewis_dk:1994,guttenplan:1994,depends_on
+lewis_dk:1994,lewis_dk:1999,further_ref
+lewis_dk:1994a,lewis_dk:1999,further_ref
+lewis_dk:1995,lewis_dk:1999,further_ref
+lewis_dk:1996,lewis_dk:1999,further_ref
+lewis_dk:1996a,lewis_dk:1999,further_ref
 lewis_dk:1996b,lewis_dk:1996d,further_ref
 lewis_dk:1996d,childers_t-etal:1996,depends_on
 lewis_dk:1996d,lewis_dk:1996b,further_ref
+lewis_dk:1997,lewis_dk:1999,further_ref
+lewis_dk:1997a,lewis_dk:1999,further_ref
 lewis_dk:1997a,sankey_h:1999,depends_on
 lewis_dk:1997b,rea_mc:2009,further_ref
 lewis_dk:1998a,armstrong_dm:1997,further_ref
+lewis_dk:1998a,lewis_dk:1999,further_ref
+lewis_dk:1999b,lewis_dk:1983b,further_ref
+lewis_dk:1999b,lewis_dk:1999,depends_on
 lewis_dk:2000a,collins_jod-etal:2004,depends_on
 lewis_dk:2001c,lewis_dk:1973,further_ref
 lewis_dk:2001d,elga:2000,further_ref
@@ -53264,6 +53362,7 @@ macbride:2015,galluzzo-loux:2015,depends_on
 macbride:2016a,ebert_pa-rossberg:2016,depends_on
 macbride:2018a,marmodoro-yates:2016,further_ref
 macbride:2020,soames:2018,further_ref
+macbride:2024,plourde_j-marion:2024,depends_on
 macbride:2024a,fritz_p-jones:2024,depends_on
 maccallum_mah:1979,hawking_sw-israel:1979,depends_on
 maccarthy_m:1985,gibson_ma:1985,depends_on
@@ -53404,7 +53503,7 @@ machamer:2016,blank_a:2016,depends_on
 machan:1999,frederick_r:1999,depends_on
 machan:2001,sterba:2001,depends_on
 machan:2012,cushman_t:2012,depends_on
-machery-etal:2004,stich_sp:1975,further_ref
+machery-etal:2004,stich_sp:2011,further_ref
 machery-etal:2015,bianchi_a:2015,depends_on
 machery-lederer:2012,werning-etal:2012,depends_on
 machery-stich_sp:2012,russell_gi-fara:2012,depends_on
@@ -54650,6 +54749,7 @@ marek_ww-etal:1991a,marek_ww-etal:1993,further_ref
 marek_ww-truszcynski:1989,brachman-etal:1989,depends_on
 marek_ww-truszcynski:1994a,macnish_c-etal:1994,depends_on
 marek_ww:1987,cercone-mccalla:1987,depends_on
+marek_ww:1993,lifschitz_v:1990,further_ref
 marek_ww:2008,ehrenfeucht-etal:2008,depends_on
 marello:1982,greisch_j:1982,depends_on
 marenbon-luscombe:2003,mcgrade:2003,depends_on
@@ -57248,6 +57348,7 @@ mcmullin_e:1993,horwich:1993,depends_on
 mcmullin_e:1994,hull_dl-etal:1994a,depends_on
 mcmullin_e:1994a,hilgevoord:1994,depends_on
 mcmullin_e:1995,radman_z:1995,depends_on
+mcmullin_e:1998,machamer:1998,depends_on
 mcmullin_e:2002,gaerdenfors-etal:2002a,depends_on
 mcmullin_e:2007,monton:2007,depends_on
 mcmullin_e:2008,psillos-curd:2008,depends_on
@@ -57694,6 +57795,7 @@ mele_a:2004b,baumann_p-betzler:2004,depends_on
 mele_a:2004c,velleman_d:2000,further_ref
 mele_a:2005,midwest:2005,depends_on
 mele_a:2005a,jackson_f-smith:2005,depends_on
+mele_a:2005b,dennett:2003,further_ref
 mele_a:2005c,mele_a:2003,further_ref
 mele_a:2005d,davis_wa:2005g,further_ref
 mele_a:2005d,ginet:2005c,further_ref
@@ -60627,6 +60729,8 @@ muellerreichau:2005,werning-etal:2005a,depends_on
 muellerschoell-vidal:2017,zimmermann_re:2017,depends_on
 muellerschoell-vidal:2017a,zimmermann_re:2017,depends_on
 muellerschoell-vidal:2017b,zimmermann_re:2017,depends_on
+muellerstach_s:2017,muellerstach_s:2023,further_ref
+muellerstach_s:2023,muellerstach_s:2017,further_ref
 muellerstrahl:2014,kaiser_mi-etal:2014,depends_on
 muench_bu:2014,wandel_lp:2014,depends_on
 muench_d:1984,smith_ba:1982,further_ref
@@ -60640,6 +60744,7 @@ mugerauer:2018,galvin_kt:2018,depends_on
 muggleton-marginean:2000,minker_j:2000,depends_on
 muglioni_jm:2011,hoeffe:2011a,depends_on
 mugnai:1989,henninger_m:1989,further_ref
+mugnai:2012,garber_d-rutherford:2012,depends_on
 muhtaroglu:2016,elrouayheb-schmidtke:2016,depends_on
 mui_cl:1999,morris_kj:2009,further_ref
 mui_cl:1999,murphy_js:1999,depends_on
@@ -62731,6 +62836,7 @@ normore:2007a,lagerlund:2007c,depends_on
 normore:2008,broughton_j-carriero:2008,depends_on
 normore:2010,pasnau-vandyke:2010a,depends_on
 normore:2011,midwest:2011,depends_on
+normore:2013,fink_jl-etal:2013,depends_on
 normore:2014,pasnau:2011,further_ref
 normore:2015a,alwishah-hayes:2015,depends_on
 normore:2016a,kaukua-ekenberg:2016,depends_on
@@ -63389,6 +63495,7 @@ oconnor_t:2002,beilby:2002,depends_on
 oconnor_t:2002a,kane_r:2002,depends_on
 oconnor_t:2002b,babich:2002,depends_on
 oconnor_t:2005,midwest:2005,depends_on
+oconnor_t:2005a,dennett:2003,further_ref
 oconnor_t:2008a,kvanvig:2008,depends_on
 oconnor_t:2009,handfield:2009,depends_on
 oconnor_t:2009a,timpe:2009,depends_on
@@ -63714,6 +63821,7 @@ oliver_a-smiley:2013,oliver_a-smiley:2016,further_ref
 oliver_a-smiley:2016,oliver_a-smiley:2013,further_ref
 oliver_a-smiley:2016a,carrara-etal:2016,depends_on
 oliver_a:1998a,armstrong_dm:1997,further_ref
+oliver_a:2000,lewis_dk:1999,further_ref
 oliver_a:2010,potter_md-ricketts:2010,depends_on
 oliver_a:2010a,lear_j-oliver:2010,depends_on
 oliver_aa:2017,garry_a-etal:2017,depends_on
@@ -63777,7 +63885,7 @@ olson_am:1994,tymieniecka:1994a,depends_on
 olson_am:1998,cohen_rs-tauber:1998,depends_on
 olson_dr:2002,jackendoff-etal:2002,depends_on
 olson_dr:2005,chemla_k:2005,depends_on
-olson_et:1997b,nichols_r-etal:2009,further_ref
+olson_et:1997b,olson_et:2009b,further_ref
 olson_et:2001,corcoran_k:2001,depends_on
 olson_et:2002b,hudson_h:2001,further_ref
 olson_et:2003,petrus:2003,depends_on
@@ -63789,6 +63897,8 @@ olson_et:2008a,baker_r:2008,further_ref
 olson_et:2008b,markosian:2008,further_ref
 olson_et:2008c,zimmerman_dw:2008,further_ref
 olson_et:2009,lepoidevin-etal:2009,depends_on
+olson_et:2009b,nichols_r-etal:2009,depends_on
+olson_et:2009b,olson_et:1997b,further_ref
 olson_et:2010a,gasser_g:2010,depends_on
 olson_et:2012,tahko:2012,depends_on
 olson_et:2012a,bradley_b-etal:2012,depends_on
@@ -65218,12 +65328,14 @@ pasnau:2011a,nolan_l:2011,depends_on
 pasnau:2011c,tapp_c-runggaldier:2011,depends_on
 pasnau:2012,marenbon:2012,depends_on
 pasnau:2012a,shields_c:2012,depends_on
+pasnau:2012b,davies_b-stump:2012,depends_on
 pasnau:2014a,mcdaniel_k:2014d,further_ref
 pasnau:2014a,normore:2014,further_ref
 pasnau:2014a,rozemond:2014a,further_ref
 pasnau:2014b,arlig:2014,further_ref
 pasnau:2014b,klima_g-hall:2014,depends_on
 pasnau:2014b,symington:2014,further_ref
+pasnau:2018a,hause_j:2018,depends_on
 pasnau:2020a,mcdonough_jk:2020,depends_on
 pasnau:2021a,cross_ri-paasch:2021,depends_on
 pasniczek:1994a,wolenski:1994,depends_on
@@ -66545,6 +66657,7 @@ perry_j:2006d,devitt_m-hanley:2006,depends_on
 perry_j:2007,orourke_m-washington:2007,depends_on
 perry_j:2008,perry_j:1975,further_ref
 perry_j:2009,almog-leonardi:2009,depends_on
+perry_j:2009a,baxter_d:2007,further_ref
 perry_j:2009b,mclaughlin_bp-etal:2009,depends_on
 perry_j:2010,campbell_jk-etal:2010,depends_on
 perry_j:2010a,velleman_d:2006,further_ref
@@ -67266,6 +67379,7 @@ pines_d:2019,gibb-etal:2019,depends_on
 pines_s:1963,crombie_ac:1963,depends_on
 pines_s:1987,wiesner_j:1987,depends_on
 pines_s:1987a,beckmann_jp-etal:1987,depends_on
+pinheirodasilva:2024,simpson_w:2023,further_ref
 pini:2003,pickave:2003,depends_on
 pini:2006,schabel:2006,depends_on
 pini:2008a,newton_la:2008,depends_on
@@ -68266,6 +68380,7 @@ potter_gw:2017,brisman_a-etal:2017,depends_on
 potter_l-rea:2017,burkhardt_h-etal:2017,depends_on
 potter_mc:2018,dealmeida_rg-gleitman:2018,depends_on
 potter_md-smiley:2002,hale_b:2001,further_ref
+potter_md:1993b,lewis_dk:1991,further_ref
 potter_md:2005,lillehammer-mellor:2005,depends_on
 potter_md:2007,leng-etal:2007,depends_on
 potter_md:2008,moran_d:2008,depends_on
@@ -72138,6 +72253,7 @@ ritchie_j:2018,sattig:2015,further_ref
 ritchie_jb-carruthers:2015,matthen:2015,depends_on
 ritchie_jb-piccinini:2019,sprevak-colombo:2019,depends_on
 ritchie_k:2017,jankovic-ludwig:2017,depends_on
+ritchie_k:2020a,asta:2018,further_ref
 ritook_z:1985,wiesner_j:1985,depends_on
 ritter_a:1978,pennock_jr-chapman:1978,depends_on
 ritter_am:2005,khoury_rc-halfwassen:2005,depends_on
@@ -72630,6 +72746,7 @@ rodriguezpereyra:2011,merricks:2007,further_ref
 rodriguezpereyra:2013a,goldschmidt_tc:2013,depends_on
 rodriguezpereyra:2015b,yi_bu:2014b,further_ref
 rodriguezpereyra:2018,dunlop_ka-levey:2018,depends_on
+rodriguezpereyra:2024,fisher-maurin:2024,depends_on
 rodriguezpineiro:1983,tymieniecka-schrag:1983,depends_on
 rodriguezpineiro:1991,tymieniecka:1991d,depends_on
 rodriguezpineiro:1996,tymieniecka:1996,depends_on
@@ -73684,9 +73801,6 @@ rossi_f-montanari:1989,brachman-etal:1989,depends_on
 rossi_g:2017,caston_v:2017,depends_on
 rossi_j:2017,overall:2017,depends_on
 rossi_jg:2001,laugier:2001,depends_on
-rossi_m-tappolet:2019,deonna-teroni:2012,further_ref
-rossi_m-tappolet:2019,deonna-teroni:2014,further_ref
-rossi_m-tappolet:2019,deonna-teroni:2015,further_ref
 rossi_m:2013,nuccetelli-seay:2012,further_ref
 rossi_m:2021,heilmann-reiss:2021,depends_on
 rossi_o:1990,tymieniecka:1990b,depends_on
@@ -73719,6 +73833,7 @@ rota_gc:2000,wiegand_o-etal:2000,depends_on
 rota_m:2012,feser:2012a,further_ref
 rota_m:2012,klima_g-hall:2012,depends_on
 rota_m:2012a,klima_g-hall:2012,depends_on
+rota_m:2012b,davies_b-stump:2012,depends_on
 rotar:2018,cann_ck:2018,depends_on
 rotenstreich:1961a,barzin-etal:1961,further_ref
 rotenstreich:1967,schilpp-friedman:1967,depends_on
@@ -77883,6 +77998,7 @@ schwab_w:2016,caston_v:2016a,depends_on
 schwab_w:2020,hetherington_s-smith:2020,depends_on
 schwab_w:2020a,arenson:2020,depends_on
 schwabe_l-blanke:2008,gallagher_s-zahavi:2008a,further_ref
+schwabe_u:2021,imhof_s:2014,further_ref
 schwabhaeuser_w-szczerba:1974,heyting:1974,depends_on
 schwabhaeuser_w:1965,barhillel:1965,depends_on
 schwager_m:2010,aloni-etal:2010,depends_on
@@ -79064,6 +79180,7 @@ shaffer_n:2013,diller_ja-kasher:2013,depends_on
 shaffer_pm-shaffer:2019,pickard_h-ahmed:2019,depends_on
 shafir:1998,depaul_mr-ramsey:1998,depends_on
 shaftesbury:1699,shaftesbury:1999c,further_ref
+shaftesbury:1999c,shaftesbury:1999b,depends_on
 shagrir-bechtel:2017,kaplan_dm:2017,depends_on
 shah_kt:1992,corsi_g-etal:1992,depends_on
 shah_mu:2017,debes:2017,depends_on
@@ -79609,6 +79726,8 @@ shieh:2018,glanzberg:2018,depends_on
 shieh:2020,miller_a:2020,depends_on
 shiel_j:1958,sorabji:1990,further_ref
 shiel_j:1987,wiesner_j:1987,depends_on
+shields_c-pasnau:2004,shields_c-pasnau:2016,further_ref
+shields_c-pasnau:2016,shields_c-pasnau:2004,further_ref
 shields_c:1987,kosman:1987a,further_ref
 shields_c:1988,annas_j:1988,depends_on
 shields_c:1990a,smith_jc:1990,depends_on
@@ -80218,6 +80337,7 @@ silva_jf:2014,silva_jf-yrjoensuuri:2014,depends_on
 silva_jf:2014a,silva_jf-yrjoensuuri:2014,depends_on
 silva_jf:2016,kaukua-ekenberg:2016,depends_on
 silva_l:2022,deonna-etal:2022,depends_on
+silva_p-oliveira:2024,lasonenaarnio-littlejohn:2024,depends_on
 silva_r:2011,illari-etal:2011,depends_on
 silver_b:2002,midwest:2002,depends_on
 silver_b:2004,midwest:2004,depends_on
@@ -80346,7 +80466,7 @@ simon_jon:2014a,brown_rio:2014,depends_on
 simon_jon:2014a,goff_p:2014a,further_ref
 simon_jon:2017,phil-perspectives:2017,depends_on
 simon_jon:2018,bennett_k-zimmerman:2018,depends_on
-simon_jon:2023,landgrebe_j-smith:2021,further_ref
+simon_jon:2023,landgrebe_j-smith:2022,further_ref
 simon_jos:1972,beck_lw:1972,depends_on
 simon_jos:1987,beckmann_jp-etal:1987,depends_on
 simon_jos:1988,henrich_d-horstmann:1988,depends_on
@@ -80410,6 +80530,7 @@ simons_p:1989a,falkenberg_g:1989,depends_on
 simons_p:1990a,irvine_ad:1990,depends_on
 simons_p:1990b,mulligan_k:1990,depends_on
 simons_p:1991,martinich-white:1991,depends_on
+simons_p:1991b,lewis_dk:1991,further_ref
 simons_p:1991c,lambert_k:1991,depends_on
 simons_p:1991d,spohn-etal:1991,depends_on
 simons_p:1991e,schurz_g-dorn:1991,depends_on
@@ -90060,6 +90181,7 @@ varga_s:2017c,debes:2017,depends_on
 varga_s:2021,kronfeldner:2021,depends_on
 vargas_m-yaffe:2014a,vargas_m-yaffe:2014,depends_on
 vargas_m:2005,midwest:2005,depends_on
+vargas_m:2005a,dennett:2003,further_ref
 vargas_m:2011,aguilar_jh-etal:2011,depends_on
 vargas_m:2011a,kane_r:2011,depends_on
 vargas_m:2012,phil-issues:2012,depends_on
@@ -94450,6 +94572,8 @@ wilson_md:1978a,hooker_m:1978,depends_on
 wilson_md:1979,wilson_md:1999,further_ref
 wilson_md:1979a,wilson_md:1999,further_ref
 wilson_md:1980,rieber_rw:1980a,depends_on
+wilson_md:1980a,kennington:1980,depends_on
+wilson_md:1980a,wilson_md:1999,further_ref
 wilson_md:1982,wilson_md:2016,further_ref
 wilson_md:1982a,wilson_md:1999,further_ref
 wilson_md:1982b,turbayne:1982,depends_on
@@ -94677,6 +94801,7 @@ wippel_jf:2002a,gracia_j-noone:2002,depends_on
 wippel_jf:2006,pacheco_mc-meirinhos:2006a,depends_on
 wippel_jf:2006a,schabel:2006,depends_on
 wippel_jf:2011a,wippel_jf:2011,depends_on
+wippel_jf:2011b,emery_k-etal:2011,depends_on
 wippern:1972a,wippern:1972,depends_on
 wiredu:1995a,kucuradi-cohen:1995,depends_on
 wirkus_b:2001,sweet_w:2001,depends_on
@@ -94771,6 +94896,9 @@ witteveen-vandenhoek:2000,cavedon-etal:2000,depends_on
 witteveen:1991,allen_jf-etal:1991,depends_on
 witteveen:1996,fuhrmann_a-rott:1996,depends_on
 wittgenstein:1913,coffey_p:1912,further_ref
+wittgenstein:1953,wittgenstein:1967c,further_ref
+wittgenstein:1961b,wittgenstein:1922,further_ref
+wittgenstein:1967c,wittgenstein:1953,further_ref
 wittgenstein:1984i,wittgenstein:1977,further_ref
 wittgenstein:1985a,soulez_a:1985,depends_on
 witthansen:1965,ajdukiewicz:1965,depends_on
@@ -96918,4 +97046,3 @@ zynda_l:2016,hajek_a-hitchcock:2016,depends_on
 zysow:2016,schmidtke_s:2016,depends_on
 zytkow_jm:1976,przelecki-etal:1976,depends_on
 zytkow_jm:1982,krajewski_w:1982,depends_on
-rodriguezpereyra:2024,fisher-maurin:2024,depends_on

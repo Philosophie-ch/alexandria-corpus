@@ -3357,7 +3357,7 @@ id,author_key,given_name_latex,given_name_unicode,family_name_latex,family_name_
 56804,kwong_jmc,Jack M.C.,Jack M.C.,Kwong,Kwong,,,,,,,false,,
 56805,kwong_oy,Oi Yee,Oi Yee,Kwong,Kwong,,,,,,,false,,
 56806,kyburg_a,Alice,Alice,Kyburg,Kyburg,,,,,,,false,,
-56807,kyburg_he,"Jr., Henry E.","Jr., Henry E.",Kyburg,Kyburg,,,,,,,false,,
+56807,kyburg_he,"Jr., Henry E.","Jr., Henry E.",Kyburg,Kyburg,,,,,,,false,"{""Kyburg Jr., Henry E.""}",
 56808,kydland_fe,Finn E.,Finn E.,Kydland,Kydland,,,,,,,false,,
 56809,kyle_b,Brent G.,Brent G.,Kyle,Kyle,,,,,,,false,,
 56810,kyle_d,David,David,Kyle,Kyle,,,,,,,false,,
