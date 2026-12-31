@@ -1,5 +1,5 @@
 # Bump version and description before opening a PR to main.
 
-version: "11.alpha-13"
-description: "Thirteenth alpha release with v11 of the bibliography data, which still contains errors and inconsistencies, but lets us test the new data structure and API. Changes w.r.t. alpha-12: the 21 Dialectica articles of 2024 now have their final page numbers. The editorial of issue 78-1 is still without pages."
+version: "11.alpha-14"
+description: "Fourteenth alpha release with v11 of the bibliography data, which still contains errors and inconsistencies, but lets us test the new data structure and API. Changes w.r.t. alpha-13: the editorial of Dialectica 78-1 (2024) now has its page numbers."
 
